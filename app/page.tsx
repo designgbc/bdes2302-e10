@@ -48,10 +48,10 @@ export default function Home() {
                 <td className="border-b border-[#dee2e6] p-2">
                   <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101594267.html" target="_blank" rel="noopener noreferrer">101594267</a>
                 </td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
+                <td className="border-b border-[#dee2e6] p-2">Connie Lin</td>
+                <td className="border-b border-[#dee2e6] p-2">Kettle chips</td>
+                <td className="border-b border-[#dee2e6] p-2">😈</td>
+                <td className="border-b border-[#dee2e6] p-2">https://www.music-map.com/</td>
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
