@@ -39,10 +39,10 @@ export default function Home() {
                     101338472
                   </a>
                 </td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
+                <td className="border-b border-[#dee2e6] p-2">Chris Kim</td>
+                <td className="border-b border-[#dee2e6] p-2">Takoyaki</td>
+                <td className="border-b border-[#dee2e6] p-2">🥹</td>
+                <td className="border-b border-[#dee2e6] p-2">https://threejs.org</td>
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
