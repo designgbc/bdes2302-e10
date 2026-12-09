@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chris Kim</title>
+    <style>
+      :root {
+        color: #12352f;
+        background: #f7faf9;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+      }
+      main {
+        width: min(1120px, calc(100% - 48px));
+        min-height: 100vh;
+        margin: 0 auto;
+        box-sizing: border-box;
+        display: grid;
+        align-content: center;
+        padding: 48px 0;
+      }
+      .back {
+        margin-bottom: 48px;
+        color: #176b60;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-decoration: none;
+      }
+      h1 {
+        margin: 0;
+        color: #145f54;
+        font-size: clamp(68px, 14vw, 148px);
+        line-height: 0.82;
+        letter-spacing: -0.075em;
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 72px;
+        border-top: 1px solid #cadad6;
+        border-bottom: 1px solid #cadad6;
+      }
+      .fact {
+        padding: 20px 24px 20px 0;
+      }
+      .fact + .fact {
+        padding-left: 24px;
+        border-left: 1px solid #cadad6;
+      }
+      .label {
+        display: block;
+        margin-bottom: 8px;
+        color: #73948e;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+      a {
+        color: #145f54;
+      }
+      @media (max-width: 600px) {
+        main {
+          width: min(1120px, calc(100% - 40px));
+        }
+        .facts {
+          grid-template-columns: 1fr;
+          margin-top: 48px;
+        }
+        .fact {
+          border-left: 0;
+          border-top: 1px solid #cadad6;
+        }
+        .fact:first-child {
+          border-top: 0;
+        }
+        .fact + .fact {
+          padding-left: 0;
+          border-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="/">← CK</a>
+      <h1>Chris<br />Kim.</h1>
+      <div class="facts">
+        <p class="fact"><span class="label">Snack</span>Takoyaki</p>
+        <p class="fact"><span class="label">Emoji</span>🥹</p>
+        <p class="fact"><span class="label">Favourite</span><a href="https://threejs.org">Three.js</a></p>
+      </div>
+    </main>
+  </body>
+</html>
+
