@@ -66,10 +66,10 @@ export default function Home() {
                 <td className="border-b border-[#dee2e6] p-2">
                   <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101632244.html" target="_blank" rel="noopener noreferrer">101632244</a>
                 </td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
+                <td className="border-b border-[#dee2e6] p-2">Giorgia</td>
+                <td className="border-b border-[#dee2e6] p-2">Cheese Puffs</td>
+                <td className="border-b border-[#dee2e6] p-2">👽</td>
+                <td className="border-b border-[#dee2e6] p-2">https://designkills.it</td>
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">

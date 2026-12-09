@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2e9">
+    <meta name="description" content="Giorgia's tiny, snack-powered corner of the internet.">
+    <title>Giorgia's Profile Arcade</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #23234a;
+        --muted: #65647b;
+        --paper: #fffdf8;
+        --purple: #6b53d7;
+        --yellow: #ffda69;
+        --line: #e8e3d8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        padding: 32px 20px;
+        background:
+          radial-gradient(ellipse at 12% 10%, #ffe8ad 0, transparent 26rem),
+          radial-gradient(ellipse at 90% 85%, #dfd6ff 0, transparent 28rem),
+          #f5f2e9;
+        color: var(--ink);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .arcade {
+        width: min(100%, 900px);
+        margin: 0 auto;
+      }
+
+      .topbar,
+      .eyebrow,
+      .level-row,
+      .quest-heading,
+      .favorite-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .topbar {
+        margin-bottom: 20px;
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .online {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        letter-spacing: 0.04em;
+      }
+
+      .online::before {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #45ac79;
+        content: "";
+      }
+
+      .hero {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 30px;
+        overflow: hidden;
+        padding: clamp(28px, 7vw, 64px);
+        border: 3px solid var(--ink);
+        border-radius: 28px;
+        background: var(--ink);
+        color: white;
+        box-shadow: 8px 8px 0 #b5a9f1;
+      }
+
+      .hero::after {
+        position: absolute;
+        right: 24%;
+        bottom: -96px;
+        width: 220px;
+        height: 220px;
+        border: 1px solid rgb(255 255 255 / 12%);
+        border-radius: 50%;
+        content: "";
+        pointer-events: none;
+      }
+
+      .hero-copy {
+        position: relative;
+        z-index: 1;
+      }
+
+      .eyebrow {
+        justify-content: flex-start;
+        margin: 0 0 18px;
+        color: #d3cbff;
+        font-size: 0.75rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow span {
+        padding: 6px 10px;
+        border: 1px solid rgb(255 255 255 / 25%);
+        border-radius: 999px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(3.2rem, 11vw, 6.5rem);
+        letter-spacing: -0.08em;
+        line-height: 0.95;
+      }
+
+      .tagline {
+        max-width: 34ch;
+        margin: 20px 0 0;
+        color: #e0ddf2;
+        font-size: clamp(1rem, 2.5vw, 1.2rem);
+        line-height: 1.6;
+      }
+
+      .alien {
+        display: grid;
+        width: clamp(112px, 22vw, 188px);
+        aspect-ratio: 1;
+        place-items: center;
+        border: 3px solid var(--ink);
+        border-radius: 36% 64% 57% 43% / 42% 42% 58% 58%;
+        background: var(--yellow);
+        box-shadow: 6px 6px 0 #9c88f4;
+        font-size: clamp(4rem, 11vw, 7rem);
+        transform: rotate(5deg);
+      }
+
+      .level-row {
+        margin: 38px 0 14px;
+        font-size: 0.9rem;
+        font-weight: 800;
+      }
+
+      .level-label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .level-chip {
+        padding: 6px 10px;
+        border-radius: 8px;
+        background: var(--yellow);
+        color: var(--ink);
+        font-size: 0.75rem;
+        letter-spacing: 0.04em;
+      }
+
+      .xp-count {
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .progress-track {
+        height: 14px;
+        overflow: hidden;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: var(--paper);
+      }
+
+      .progress-fill {
+        width: 0;
+        height: 100%;
+        border-radius: inherit;
+        background: var(--purple);
+        transition: width 350ms ease;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        margin-top: 26px;
+      }
+
+      .card {
+        padding: clamp(20px, 4vw, 30px);
+        border: 2px solid var(--ink);
+        border-radius: 20px;
+        background: var(--paper);
+        box-shadow: 4px 4px 0 var(--line);
+      }
+
+      .card h2 {
+        margin: 0;
+        font-size: 1.1rem;
+        letter-spacing: -0.02em;
+      }
+
+      .card-kicker {
+        margin: 0 0 12px;
+        color: var(--purple);
+        font-size: 0.7rem;
+        font-weight: 900;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .favorite-row {
+        justify-content: flex-start;
+        margin-top: 18px;
+      }
+
+      .favorite-icon,
+      .badge-icon {
+        display: grid;
+        flex: 0 0 auto;
+        width: 48px;
+        height: 48px;
+        place-items: center;
+        border-radius: 14px;
+        background: #f1edff;
+        font-size: 1.6rem;
+      }
+
+      .favorite-row strong,
+      .favorite-row span {
+        display: block;
+      }
+
+      .favorite-row span {
+        margin-top: 3px;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .quest-card {
+        background: #fff8df;
+      }
+
+      .quest-card p:not(.card-kicker) {
+        margin: 12px 0 18px;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .quest-link {
+        color: var(--purple);
+        font-weight: 800;
+        text-underline-offset: 3px;
+      }
+
+      button {
+        min-height: 46px;
+        padding: 0 16px;
+        border: 2px solid var(--ink);
+        border-radius: 12px;
+        background: var(--purple);
+        color: white;
+        cursor: pointer;
+        font: inherit;
+        font-size: 0.9rem;
+        font-weight: 800;
+        transition: transform 120ms ease, box-shadow 120ms ease;
+      }
+
+      button:hover:not(:disabled) {
+        box-shadow: 3px 3px 0 var(--ink);
+        transform: translate(-2px, -2px);
+      }
+
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #e08b44;
+        outline-offset: 4px;
+      }
+
+      button:disabled {
+        background: #45835e;
+        cursor: default;
+      }
+
+      .badge {
+        display: none;
+        align-items: center;
+        gap: 10px;
+        margin-top: 14px;
+        color: #356847;
+        font-size: 0.85rem;
+        font-weight: 800;
+      }
+
+      .badge.unlocked {
+        display: flex;
+      }
+
+      .badge-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: #dff3e5;
+        font-size: 1.1rem;
+      }
+
+      footer {
+        padding: 28px 4px 8px;
+        color: var(--muted);
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      @media (max-width: 620px) {
+        body {
+          padding: 22px 16px;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+
+        .alien {
+          width: 108px;
+        }
+
+        .cards {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="arcade">
+      <header class="topbar">
+        <span>Player profile · 01</span>
+        <span class="online">Ready to explore</span>
+      </header>
+
+      <section class="hero" aria-labelledby="profile-name">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>✨ New player</span><span>Profile unlocked</span></p>
+          <h1 id="profile-name">Hi, I'm<br>Giorgia!</h1>
+          <p class="tagline">A little corner of the internet for snack breaks, good finds, and out-of-this-world vibes.</p>
+        </div>
+        <div class="alien" aria-hidden="true">👽</div>
+      </section>
+
+      <section aria-label="Player level">
+        <div class="level-row">
+          <div class="level-label"><span class="level-chip">LVL 01</span><span>Cosmic explorer</span></div>
+          <span class="xp-count" id="xp-count">0 / 100 XP</span>
+        </div>
+        <div
+          class="progress-track"
+          id="xp-progress"
+          role="progressbar"
+          aria-label="Experience points"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <div class="progress-fill" id="xp-fill"></div>
+        </div>
+      </section>
+
+      <div class="cards">
+        <section class="card" aria-labelledby="favorites-title">
+          <p class="card-kicker">Player favorites</p>
+          <h2 id="favorites-title">A few things I love</h2>
+          <div class="favorite-row">
+            <div class="favorite-icon" aria-hidden="true">🧀</div>
+            <div><strong>Cheese Puffs</strong><span>Fuel for the next adventure</span></div>
+          </div>
+          <div class="favorite-row">
+            <div class="favorite-icon" aria-hidden="true">👽</div>
+            <div><strong>Favorite emoji</strong><span>Always a little extra-terrestrial</span></div>
+          </div>
+        </section>
+
+        <section class="card quest-card" aria-labelledby="quest-title">
+          <p class="card-kicker">Daily mini quest · +25 XP</p>
+          <h2 id="quest-title">Explore a favorite site</h2>
+          <p>Take a peek at <a class="quest-link" href="https://designkills.it" target="_blank" rel="noopener noreferrer">designkills.it ↗</a>, then claim your XP.</p>
+          <button id="claim-xp" type="button">Claim 25 XP</button>
+          <div class="badge" id="badge" role="status" aria-live="polite">
+            <span class="badge-icon" aria-hidden="true">🏆</span>
+            <span>Quest complete! Badge unlocked.</span>
+          </div>
+        </section>
+      </div>
+
+      <footer>Thanks for stopping by. Stay curious, earthling! 👋</footer>
+    </main>
+    <script>
+      const claimButton = document.getElementById("claim-xp");
+      const xpCount = document.getElementById("xp-count");
+      const xpProgress = document.getElementById("xp-progress");
+      const xpFill = document.getElementById("xp-fill");
+      const badge = document.getElementById("badge");
+
+      claimButton.addEventListener("click", () => {
+        claimButton.disabled = true;
+        claimButton.textContent = "Quest complete!";
+        xpCount.textContent = "25 / 100 XP";
+        xpProgress.setAttribute("aria-valuenow", "25");
+        xpFill.style.width = "25%";
+        badge.classList.add("unlocked");
+      });
+    </script>
+  </body>
+</html>
