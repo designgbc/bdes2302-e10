@@ -36,7 +36,16 @@ export default function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    101338472
+                    .html
+                  </a>
+                  &nbsp;
+                  <a
+                    className="text-[#0d6efd] underline hover:text-[#0a58ca]"
+                    href="/101338472"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    .tsx
                   </a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2">Chris Kim</td>
@@ -46,7 +55,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101594267.html" target="_blank" rel="noopener noreferrer">101594267</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101594267.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101594267" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2">Connie Lin</td>
                 <td className="border-b border-[#dee2e6] p-2">Kettle chips</td>
@@ -55,7 +66,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101374878.html" target="_blank" rel="noopener noreferrer">101374878</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101374878.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101374878" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
@@ -64,7 +77,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101632244.html" target="_blank" rel="noopener noreferrer">101632244</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101632244.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101632244" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2">Giorgia</td>
                 <td className="border-b border-[#dee2e6] p-2">Cheese Puffs</td>
@@ -73,7 +88,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101601608.html" target="_blank" rel="noopener noreferrer">101601608</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101601608.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101601608" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
@@ -82,7 +99,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101608925.html" target="_blank" rel="noopener noreferrer">101608925</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101608925.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101608925" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
@@ -91,7 +110,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101620796.html" target="_blank" rel="noopener noreferrer">101620796</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101620796.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101620796" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
@@ -100,7 +121,9 @@ export default function Home() {
               </tr>
               <tr>
                 <td className="border-b border-[#dee2e6] p-2">
-                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101502139.html" target="_blank" rel="noopener noreferrer">101502139</a>
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/pages/101502139.html" target="_blank" rel="noopener noreferrer">.html</a>
+                  &nbsp;
+                  <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101502139" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
                 <td className="border-b border-[#dee2e6] p-2"></td>
