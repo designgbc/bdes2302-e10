@@ -5,9 +5,9 @@
   --card-foreground: inherit;
   --popover: inherit;
   --popover-foreground: inherit;
-  --primary: inherit;
+  --primary: #4a1424;
   --primary-foreground: inherit;
-  --secondary: inherit;
+  --secondary: #e798c3;
   --secondary-foreground: inherit;
   --muted: inherit;
   --muted-foreground: inherit;
@@ -17,7 +17,7 @@
   --border: inherit;
   --input: inherit;
   --ring: inherit;
-  --chart-1: inherit;
+  --chart-1: #e798c3;
   --chart-2: inherit;
   --chart-3: inherit;
   --chart-4: inherit;
